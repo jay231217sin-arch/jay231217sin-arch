@@ -3,25 +3,25 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Hello%2C+I'm+Jay+Singh+%F0%9F%91%8B;Open+Source+%7C+Software+Development;Learning.+Building.+Contributing.;Turning+curiosity+into+code." alt="Animated introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=23&duration=2600&pause=750&color=FF4D6D&center=true&vCenter=true&width=900&lines=%3E+Hello%2C+I'm+Jay+Singh;%3E+Software+Developer+in+Progress;%3E+Open-Source+Contributor;%3E+Learning.+Building.+Shipping.;%3E+Turning+ideas+into+code." alt="Animated developer introduction in JetBrains Mono" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/OPEN%20SOURCE-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/GSOC%20JOURNEY-2027-F97316?style=for-the-badge&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/%3E_OPEN_SOURCE-22D3EE?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/PYTHON-A855F7?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-EC4899?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/GSOC_PREP-2027-EF4444?style=for-the-badge&logo=google&logoColor=white" />
 </p>
 
-<h2 align="center">✦ Building my journey, one commit at a time ✦</h2>
+<h2 align="center"><code>&lt; Building. Learning. Contributing. /&gt;</code></h2>
 
 <p align="center">
-  I'm Jay, a student developer who enjoys exploring how software is built, learning from experienced engineers and contributing to projects that make a difference. I’m motivated by curiosity: understanding unfamiliar code, solving problems, improving the quality of software and sharing what I learn along the way.
+  Student developer focused on writing better code, understanding real-world systems and growing through open-source collaboration. I enjoy exploring unfamiliar codebases, solving problems, debugging, testing and turning ideas into useful software.
 </p>
 
 <p align="center">
-  <a href="https://github.com/jay231217sin-arch?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-8B5CF6?style=for-the-badge&logo=github" /></a>
-  <a href="https://github.com/jay231217sin-arch?tab=followers"><img src="https://img.shields.io/github/followers/jay231217sin-arch?style=for-the-badge&logo=github&label=Followers&color=EC4899" /></a>
+  <a href="https://github.com/jay231217sin-arch?tab=repositories"><img src="https://img.shields.io/badge/⌘_EXPLORE-REPOSITORIES-8B5CF6?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/jay231217sin-arch?tab=followers"><img src="https://img.shields.io/github/followers/jay231217sin-arch?style=for-the-badge&logo=github&label=DEV%20COMMUNITY&color=EC4899" /></a>
 </p>
 
 ---
