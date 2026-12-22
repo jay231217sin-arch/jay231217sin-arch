@@ -61,16 +61,17 @@ Open source gives me the opportunity to learn from production code, collaborate 
   <a href="https://github.com/AOSSIE-Org/PictoPy/pull/1861"><img src="https://img.shields.io/badge/PictoPy-PR%20%231861-06B6D4?style=for-the-badge&logo=github" /></a>
 </p>
 
-## <img src="https://img.shields.io/badge/04-CURRENT%20INTERESTS-EF4444?style=flat-square" />
+## <img src="https://img.shields.io/badge/04-CURRENT%20INTERESTS-A855F7?style=flat-square" />
 
-| Focus | What I’m working to understand |
-|:--|:--|
-| Open source | Repository workflows, issues, pull requests and reviews |
-| Python | Practical development, scripting and tooling |
-| C++ & DSA | Programming fundamentals and problem-solving |
-| Web development | Building useful, responsive interfaces |
-| Software quality | Testing, debugging and maintainability |
-| Engineering | Code structure, architecture and collaboration |
+<p align="center">
+  <img src="assets/interests-panel.svg" width="100%" alt="Colorful liquid-glass cards showing my current interests: open source, Python, C++ and DSA, web development, software quality, and engineering." />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/EXPLORE-22D3EE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/EXPERIMENT-A855F7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/IMPROVE-EC4899?style=for-the-badge" />
+</p>
 
 ## <img src="https://img.shields.io/badge/05-GITHUB%20DASHBOARD-FF1744?style=flat-square" />
 
