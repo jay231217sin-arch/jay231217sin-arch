@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Jay Singh — Open Source Developer</title>
+  <desc id="desc">Midnight blue abstract developer banner with subtle grid lines, glowing blue accents, and geometric circuit paths.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d1a"/>
+      <stop offset="0.55" stop-color="#101c35"/>
+      <stop offset="1" stop-color="#07111f"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#38bdf8" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8ab4e8" stroke-opacity=".09" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="orb">
+      <stop offset="0" stop-color="#2563eb" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="980" cy="90" r="260" fill="url(#orb)"/>
+  <circle cx="220" cy="360" r="220" fill="url(#orb)" opacity=".55"/>
+  <g fill="none" stroke="#60a5fa" stroke-opacity=".35" stroke-width="2">
+    <path d="M760 0V78H860V132H1020V205H1200"/>
+    <path d="M820 360V286H930V238H1090V174H1200"/>
+    <path d="M940 0V42H1080V92H1200"/>
+    <path d="M0 280H110V230H220V188H330"/>
+  </g>
+  <g fill="#7dd3fc" opacity=".8">
+    <circle cx="860" cy="132" r="4"/><circle cx="1020" cy="205" r="4"/>
+    <circle cx="930" cy="238" r="4"/><circle cx="1090" cy="174" r="4"/>
+    <circle cx="1080" cy="92" r="4"/><circle cx="220" cy="188" r="4"/>
+  </g>
+  <rect x="72" y="72" width="5" height="216" rx="3" fill="url(#glow)"/>
+  <text x="108" y="150" fill="#e5f0ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="1">JAY SINGH</text>
+  <text x="112" y="198" fill="#93c5fd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="600" letter-spacing="5">OPEN SOURCE  /  SOFTWARE DEVELOPMENT</text>
+  <text x="112" y="250" fill="#aabbd2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Learning by building. Growing through collaboration.</text>
+  <g transform="translate(1040 270)" fill="none" stroke="#60a5fa" stroke-width="2" opacity=".8">
+    <path d="M0 0l28-28 28 28-28 28z"/><path d="M28-28v56M0 0h56"/>
+  </g>
+</svg>
