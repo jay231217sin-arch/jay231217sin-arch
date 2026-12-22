@@ -54,11 +54,24 @@ I’m working towards becoming a thoughtful, well-rounded software developer. I 
 
 ## <img src="https://img.shields.io/badge/03-OPEN%20SOURCE%20JOURNEY-EC4899?style=flat-square" />
 
-Open source gives me the opportunity to learn from production code, collaborate with developers and improve software through practical contributions. I’m building experience by understanding project guidelines, investigating issues, testing changes and responding to review feedback.
+I’m growing through real-world open-source work: exploring unfamiliar codebases, understanding project conventions, choosing focused issues, testing changes locally, and learning from maintainer feedback. My goal is to make useful, reviewable contributions while becoming a better collaborator and engineer.
 
 <p align="center">
-  <a href="https://github.com/Submitty/Submitty/pull/13824"><img src="https://img.shields.io/badge/Submitty-PR%20%2313824-8B5CF6?style=for-the-badge&logo=github" /></a>
-  <a href="https://github.com/AOSSIE-Org/PictoPy/pull/1861"><img src="https://img.shields.io/badge/PictoPy-PR%20%231861-06B6D4?style=for-the-badge&logo=github" /></a>
+  <img src="assets/open-source-journey.svg" width="100%" alt="Open-source journey: discover a project, understand its codebase, choose an issue, build and test, open a pull request, and learn from review." />
+</p>
+
+### Selected contribution work
+
+<p align="center">
+  <a href="https://github.com/Submitty/Submitty/pull/13824"><img src="https://img.shields.io/badge/Submitty-View%20PR%20%2313824-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="View Submitty pull request 13824" /></a>
+  <a href="https://github.com/AOSSIE-Org/PictoPy/pull/1861"><img src="https://img.shields.io/badge/PictoPy-View%20PR%20%231861-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="View PictoPy pull request 1861" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LEARN-22D3EE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BUILD-A855F7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TEST-EF4444?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CONTRIBUTE-22C55E?style=for-the-badge" />
 </p>
 
 ## <img src="https://img.shields.io/badge/04-CURRENT%20INTERESTS-A855F7?style=flat-square" />
