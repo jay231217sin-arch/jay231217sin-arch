@@ -72,7 +72,9 @@ Open source gives me the opportunity to learn from production code, collaborate 
 | Software quality | Testing, debugging and maintainability |
 | Engineering | Code structure, architecture and collaboration |
 
-## <img src="https://img.shields.io/badge/05-GITHUB%20DASHBOARD-F59E0B?style=flat-square" />
+## <img src="https://img.shields.io/badge/05-GITHUB%20DASHBOARD-FF1744?style=flat-square" />
+
+<p align="center"><img src="https://img.shields.io/badge/CURRENT%20STREAK-NEON%20RED-FF1744?style=for-the-badge&logo=火&logoColor=white" alt="Current streak accent" /></p>
 
 <p align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=jay231217sin-arch&show_icons=true&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=DDD6FE&icon_color=F472B6&ring_color=F97316&rank_icon=github" alt="GitHub stats" />
@@ -80,7 +82,7 @@ Open source gives me the opportunity to learn from production code, collaborate 
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=jay231217sin-arch&hide_border=true&background=0B1020&ring=A855F7&fire=EF4444&currStreakLabel=22D3EE&sideLabels=F9A8D4&dates=94A3B8" alt="Contribution streak" />
+  <img width="95%" src="https://streak-stats.demolab.com?user=jay231217sin-arch&hide_border=true&background=0B1020&ring=FF1744&fire=FF1744&currStreakNum=FF2D55&currStreakLabel=FF4D6D&sideNums=FF6B81&sideLabels=F9A8D4&dates=94A3B8&stroke=FF174433" alt="Contribution streak" />
 </p>
 
 <p align="center">
