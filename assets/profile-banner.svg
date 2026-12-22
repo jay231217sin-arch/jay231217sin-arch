@@ -25,4 +25,27 @@
 <text x="112" y="218" fill="#f0abfc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3">OPEN SOURCE  /  SOFTWARE DEVELOPMENT</text>
 <text x="112" y="263" fill="#dbeafe" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">Curious mind. Thoughtful code. Continuous growth.</text>
 <g transform="translate(1035 270)" fill="none" stroke="url(#rainbow)" stroke-width="3" filter="url(#glow)"><path d="M0 0l30-30 30 30-30 30z"/><path d="M30-30v60M0 0h60"/><circle cx="30" cy="0" r="8"/></g>
+
+<!-- Liquid-glass floating identity chips -->
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <g transform="translate(825 95)">
+    <rect width="270" height="58" rx="18" fill="#ffffff" fill-opacity=".075" stroke="#ffffff" stroke-opacity=".30" stroke-width="1.4"/>
+    <path d="M18 1H245" stroke="#ffffff" stroke-opacity=".35" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="29" cy="29" r="7" fill="#22d3ee" filter="url(#glow)"/>
+    <text x="49" y="36" fill="#e0f2fe" font-size="17" font-weight="700" letter-spacing="1">OPEN SOURCE</text>
+  </g>
+  <g transform="translate(865 170)">
+    <rect width="230" height="58" rx="18" fill="#a855f7" fill-opacity=".12" stroke="#c4b5fd" stroke-opacity=".42" stroke-width="1.4"/>
+    <path d="M18 1H205" stroke="#ffffff" stroke-opacity=".32" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="29" cy="29" r="7" fill="#ec4899" filter="url(#glow)"/>
+    <text x="49" y="36" fill="#f5d0fe" font-size="17" font-weight="700" letter-spacing="1">BUILD • LEARN</text>
+  </g>
+  <g transform="translate(825 245)">
+    <rect width="270" height="58" rx="18" fill="#ef4444" fill-opacity=".10" stroke="#fda4af" stroke-opacity=".40" stroke-width="1.4"/>
+    <path d="M18 1H245" stroke="#ffffff" stroke-opacity=".30" stroke-width="1.2" stroke-linecap="round"/>
+    <circle cx="29" cy="29" r="7" fill="#fb7185" filter="url(#glow)"/>
+    <text x="49" y="36" fill="#ffe4e6" font-size="17" font-weight="700" letter-spacing="1">GSOC JOURNEY 2027</text>
+  </g>
+</g>
+
 </svg>
