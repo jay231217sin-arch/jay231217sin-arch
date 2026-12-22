@@ -28,13 +28,9 @@
 
 ## <img src="https://img.shields.io/badge/01-ABOUT%20ME-22D3EE?style=flat-square" />
 
-I’m working towards becoming a thoughtful, well-rounded software developer. I enjoy the process behind good engineering—not only writing code, but also reading existing implementations, reproducing bugs, writing tests, understanding design decisions and communicating clearly with a team.
-
-- 🔭 **Exploring:** real-world open-source repositories and collaborative development.
-- 🌱 **Learning:** Python, C++, JavaScript, data structures and software engineering fundamentals.
-- 🧪 **Practising:** debugging, testing, Git workflows, code reviews and maintainable code.
-- 🤝 **Community:** learning from maintainers and contributing constructively.
-- 🎯 **Current milestone:** preparing for Google Summer of Code 2027.
+<p align="center">
+  <img src="assets/about-me-glass.svg" width="100%" alt="About Jay Singh: a student and developer in progress exploring open source, learning Python, C++ and JavaScript, practising software engineering, and preparing for GSoC 2027." />
+</p>
 
 ## <img src="https://img.shields.io/badge/02-TECH%20STACK-A855F7?style=flat-square" />
 
