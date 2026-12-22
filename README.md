@@ -16,7 +16,32 @@
 <h2 align="center"><code>&lt; Building. Learning. Contributing. /&gt;</code></h2>
 
 <p align="center">
-  Student developer focused on writing better code, understanding real-world systems and growing through open-source collaboration. I enjoy exploring unfamiliar codebases, solving problems, debugging, testing and turning ideas into useful software.
+  <samp><b>const developer = "Jay Singh";</b></samp>
+</p>
+
+<p align="center">
+  <strong><code>Building software. Exploring possibilities. Creating impact.</code></strong>
+</p>
+
+<p align="center">
+  <samp>
+    I'm a student developer exploring software engineering,<br/>
+    open-source development and problem-solving. I enjoy diving<br/>
+    into unfamiliar codebases, understanding real-world systems,<br/>
+    debugging challenges, writing reliable tests and turning<br/>
+    ideas into practical solutions.
+  </samp>
+</p>
+
+<p align="center">
+  <code>Clean Code</code> &nbsp;•&nbsp;
+  <code>Open Source</code> &nbsp;•&nbsp;
+  <code>Problem Solving</code> &nbsp;•&nbsp;
+  <code>Continuous Learning</code>
+</p>
+
+<p align="center">
+  <samp>while (learning) { build(); contribute(); grow(); }</samp>
 </p>
 
 <p align="center">
