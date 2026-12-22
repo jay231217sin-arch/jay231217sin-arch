@@ -1,100 +1,115 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Jay Singh — Open Source Developer" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Jay Singh — Developer and Open Source Contributor" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=Hello%2C+I'm+Jay+Singh+%F0%9F%91%8B;Open+Source+%7C+Software+Development;Learning.+Building.+Contributing.;Turning+curiosity+into+code." alt="Animated introduction" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/OPEN%20SOURCE-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/DEVELOPER-06B6D4?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/BUILDING-EC4899?style=for-the-badge&logo=rocket&logoColor=white" />
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/GSOC%20JOURNEY-2027-F97316?style=for-the-badge&logo=google&logoColor=white" />
 </p>
 
-<h2 align="center">Hey, I'm Jay Singh 👋</h2>
+<h2 align="center">✦ Building my journey, one commit at a time ✦</h2>
+
 <p align="center">
-  <b>Student Developer · Open-Source Contributor · Curious Problem Solver</b><br/>
-  I enjoy understanding how software works, learning from real codebases and turning ideas into useful, reliable applications.
+  I'm Jay, a student developer who enjoys exploring how software is built, learning from experienced engineers and contributing to projects that make a difference. I’m motivated by curiosity: understanding unfamiliar code, solving problems, improving the quality of software and sharing what I learn along the way.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=F472B6&center=true&vCenter=true&width=720&lines=Exploring+the+world+of+open+source;Writing+code+and+learning+every+day;Debugging+%7C+Testing+%7C+Problem+Solving;Building+skills+for+GSoC+2027" alt="Animated developer introduction" />
+  <a href="https://github.com/jay231217sin-arch?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-8B5CF6?style=for-the-badge&logo=github" /></a>
+  <a href="https://github.com/jay231217sin-arch?tab=followers"><img src="https://img.shields.io/github/followers/jay231217sin-arch?style=for-the-badge&logo=github&label=Followers&color=EC4899" /></a>
 </p>
 
 ---
 
-## 🧭 About Me
+## <img src="https://img.shields.io/badge/01-ABOUT%20ME-22D3EE?style=flat-square" />
 
-I'm a student developer on a continuous journey of learning, experimenting and contributing. I’m especially interested in the craft behind good software: readable code, thoughtful design, reliable tests and helpful collaboration.
+I’m working towards becoming a thoughtful, well-rounded software developer. I enjoy the process behind good engineering—not only writing code, but also reading existing implementations, reproducing bugs, writing tests, understanding design decisions and communicating clearly with a team.
 
-I like exploring unfamiliar repositories, tracing how different parts of a project work together, understanding reported issues and finding practical ways to improve the developer and user experience.
+- 🔭 **Exploring:** real-world open-source repositories and collaborative development.
+- 🌱 **Learning:** Python, C++, JavaScript, data structures and software engineering fundamentals.
+- 🧪 **Practising:** debugging, testing, Git workflows, code reviews and maintainable code.
+- 🤝 **Community:** learning from maintainers and contributing constructively.
+- 🎯 **Current milestone:** preparing for Google Summer of Code 2027.
 
-- 🔭 **Currently exploring:** open-source development and real-world software projects.
-- 🌱 **Learning:** Python, C++, JavaScript, data structures and software engineering practices.
-- 🧪 **Practising:** debugging, testing, code review and writing maintainable changes.
-- 🤝 **Community:** learning to collaborate with contributors and maintainers.
-- 🎯 **2027 goal:** prepare for Google Summer of Code and make meaningful contributions.
-
-## 🛠️ Technologies & Tools
+## <img src="https://img.shields.io/badge/02-TECH%20STACK-A855F7?style=flat-square" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,git,github,linux,vscode,docker&perline=5" alt="Languages and developer tools" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,git,github,linux,vscode,docker&perline=5" alt="Technology icons" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111827" />
 </p>
 
-## 🌍 Open-Source Journey
+## <img src="https://img.shields.io/badge/03-OPEN%20SOURCE%20JOURNEY-EC4899?style=flat-square" />
 
-Open source is where I get to learn from production code, understand different engineering approaches and contribute alongside people who care about building useful software.
+Open source gives me the opportunity to learn from production code, collaborate with developers and improve software through practical contributions. I’m building experience by understanding project guidelines, investigating issues, testing changes and responding to review feedback.
 
-**Selected pull requests**
-- 💜 [Submitty — Pull request #13824](https://github.com/Submitty/Submitty/pull/13824)
-- ❤️ [PictoPy — Pull request #1861](https://github.com/AOSSIE-Org/PictoPy/pull/1861)
+<p align="center">
+  <a href="https://github.com/Submitty/Submitty/pull/13824"><img src="https://img.shields.io/badge/Submitty-PR%20%2313824-8B5CF6?style=for-the-badge&logo=github" /></a>
+  <a href="https://github.com/AOSSIE-Org/PictoPy/pull/1861"><img src="https://img.shields.io/badge/PictoPy-PR%20%231861-06B6D4?style=for-the-badge&logo=github" /></a>
+</p>
 
-I’m working on becoming a stronger contributor by taking time to understand project conventions, reproduce issues, test changes and communicate clearly in reviews.
+## <img src="https://img.shields.io/badge/04-CURRENT%20INTERESTS-EF4444?style=flat-square" />
 
-## 🧠 What I'm Interested In
-
-| Area | What I'm exploring |
+| Focus | What I’m working to understand |
 |:--|:--|
-| Open source | Codebases, issues, pull requests and reviews |
-| Software engineering | Clean code, architecture and maintainability |
-| Python | Scripting, tooling and practical development |
-| C++ & DSA | Problem solving and programming fundamentals |
-| Web development | Building useful and accessible interfaces |
-| Quality | Debugging, testing and reliable changes |
+| Open source | Repository workflows, issues, pull requests and reviews |
+| Python | Practical development, scripting and tooling |
+| C++ & DSA | Programming fundamentals and problem-solving |
+| Web development | Building useful, responsive interfaces |
+| Software quality | Testing, debugging and maintainability |
+| Engineering | Code structure, architecture and collaboration |
 
-## 📈 GitHub Overview
+## <img src="https://img.shields.io/badge/05-GITHUB%20DASHBOARD-F59E0B?style=flat-square" />
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jay231217sin-arch&show_icons=true&hide_border=true&bg_color=0B1020&title_color=F472B6&text_color=DDD6FE&icon_color=22D3EE&ring_color=F97316&rank_icon=github" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jay231217sin-arch&layout=compact&hide_border=true&bg_color=0B1020&title_color=A78BFA&text_color=DDD6FE&langs_count=6" alt="Most used languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=jay231217sin-arch&show_icons=true&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=DDD6FE&icon_color=F472B6&ring_color=F97316&rank_icon=github" alt="GitHub stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jay231217sin-arch&layout=compact&hide_border=true&bg_color=0B1020&title_color=A78BFA&text_color=DDD6FE&langs_count=6" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=jay231217sin-arch&hide_border=true&background=0B1020&ring=A855F7&fire=EF4444&currStreakLabel=22D3EE&sideLabels=F9A8D4&dates=A1A1AA" alt="GitHub contribution streak" />
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=jay231217sin-arch&hide_border=true&background=0B1020&ring=A855F7&fire=EF4444&currStreakLabel=22D3EE&sideLabels=F9A8D4&dates=94A3B8" alt="Contribution streak" />
 </p>
 
-## 🎯 Goals for 2027
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=jay231217sin-arch&bg_color=0B1020&color=DDD6FE&line=22D3EE&point=F472B6&area=true&area_color=7C3AED&hide_border=true" alt="GitHub contribution activity graph" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=jay231217sin-arch&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub profile trophies" />
+</p>
+
+## <img src="https://img.shields.io/badge/06-ROADMAP%202027-22C55E?style=flat-square" />
 
 - [ ] Make consistent, meaningful open-source contributions.
-- [ ] Become more confident reading and navigating large codebases.
+- [ ] Become confident navigating and understanding large codebases.
 - [ ] Strengthen Python, C++ and problem-solving fundamentals.
 - [ ] Improve testing, debugging and code-review skills.
-- [ ] Learn from maintainers and collaborate with developer communities.
+- [ ] Collaborate with developer communities and learn from maintainers.
 - [ ] Work towards Google Summer of Code 2027.
 
 ---
 
 <p align="center">
-  <img src="https://img.shields.io/badge/LEARN-22D3EE?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/BUILD-A855F7?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/CONTRIBUTE-EF4444?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/IMPROVE-F59E0B?style=for-the-badge" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1200&color=F59E0B&center=true&vCenter=true&width=650&lines=Stay+curious.;Keep+experimenting.;Build+with+purpose.;Contribute+with+impact." alt="Closing animation" />
 </p>
-<p align="center"><i>Stay curious. Keep building. Make every contribution count.</i></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LEARN-22D3EE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CREATE-A855F7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/CONTRIBUTE-EC4899?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GROW-F59E0B?style=for-the-badge" />
+</p>
+<p align="center"><i>Curiosity starts it. Consistency shapes it. Collaboration makes it better.</i></p>
