@@ -94,14 +94,18 @@ Open source gives me the opportunity to learn from production code, collaborate 
   <img src="https://github-profile-trophy.vercel.app/?username=jay231217sin-arch&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub profile trophies" />
 </p>
 
-## <img src="https://img.shields.io/badge/06-ROADMAP%202027-22C55E?style=flat-square" />
+## <img src="https://img.shields.io/badge/06-ROADMAP%202027-A855F7?style=flat-square" />
 
-- [ ] Make consistent, meaningful open-source contributions.
-- [ ] Become confident navigating and understanding large codebases.
-- [ ] Strengthen Python, C++ and problem-solving fundamentals.
-- [ ] Improve testing, debugging and code-review skills.
-- [ ] Collaborate with developer communities and learn from maintainers.
-- [ ] Work towards Google Summer of Code 2027.
+<p align="center">
+  <img src="assets/roadmap-2027.svg" width="100%" alt="My 2027 developer roadmap: open-source foundations, Python development, C++ and problem solving, engineering quality, collaboration, and GSoC preparation." />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/01-LEARN-22D3EE?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/02-BUILD-A855F7?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/03-CONTRIBUTE-EC4899?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/04-GROW-22C55E?style=for-the-badge" />
+</p>
 
 ---
 
